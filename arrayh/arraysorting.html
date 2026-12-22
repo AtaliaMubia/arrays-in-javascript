@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <button onclick="f1()">number ascending</button><br><br>
+         <button onclick="f2()">number descending</button><br><br>
+          <button onclick="f3()">strings ascending</button><br><br>
+           <button onclick="f4()">strings descending</button><br><br>
+           <p id="i1"></p>
+           <p id="i2"></p>
+           <script>
+            var n=[12, 45, 67, 23, 89, 34];
+            function f1(){
+                n.sort(function(a,b){return a-b});
+                document.getElementById("i1").innerHTML="The ascending order of numbers is: "+n;
+            }
+            function f2(){
+                n.sort(function(a,b){return b-a});
+                document.getElementById("i2").innerHTML="The descending order of numbers is: "+n;
+            }
+            var s=["Natasha", "David", "Amanda", "Zoe"];
+            function f3(){
+                document.getElementById("i1").innerHTML="before sorting: "+s;
+                s.sort();
+                document.getElementById("i2").innerHTML="after sorting: "+s;
+            }
+            function f4(){
+                document.getElementById("i1").innerHTML="before sorting: "+s;
+                s.sort().reverse();
+                document.getElementById("i2").innerHTML="after sorting: "+s;
+            }
+           </script>
+    </body>
+</html>
